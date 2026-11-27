@@ -121,6 +121,7 @@ char * escapeConfigWord(char * src)
                 dst[c++] = *pp;
         }
     }
+    dst[c] = '\0';
     return dst;
 } /* escapeConfigWord */
 
